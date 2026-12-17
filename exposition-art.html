@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Art</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-club">
+
+    <header class="site-header">
+        <div class="logo">
+            <h1>Club Culturel El Medina</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" hidden>
+
+        <label for="menu-toggle" class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="main-nav" aria-label="Menu principal">
+            <ul class="nav-list menu-desktop">
+                <li><a href="home.html" class="active">Accueil</a></li>
+                <li><a href="index.html">Connexion</a></li>
+                <li><a href="profile.html">Profil</a></li>
+                <li><a href="register-event.html?event=Exposition%20Art">Inscription événement</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="adhesion.html">Adhésion</a></li>
+                <li><a href="calendrier.html">Calendrier</a></li>
+            </ul>
+
+            <div class="menu-mobile" hidden>
+                <a href="home.html">Accueil</a>
+                <a href="index.html">Connexion</a>
+                <a href="profile.html">Profil</a>
+                <a href="register-event.html?event=Exposition%20Art">Inscription événement</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="adhesion.html">Adhésion</a>
+                <a href="calendrier.html">Calendrier</a>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <h2>Exposition Art</h2>
+        <img src="image/exposition art accueil.jpg"
+            alt="Art">
+        <p>Date : 25 mars 2026</p>
+        <p>L’Exposition Art met en valeur les créations d’artistes locaux et étudiants passionnés. Elle présente des
+            œuvres variées comme des peintures, des sculptures et des photographies. Cet événement offre un espace
+            d’échange et de découverte pour tous les amateurs d’art.</p><br>
+        <a href="register-event.html?event=Exposition%20Art" class="btn btn-primary">S'inscrire</a>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Club Culturel El Medina – Tunis | Tous droits réservés</p>
+        <p><a href="contact.html">Contact</a> | <a href="about.html">À propos</a></p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

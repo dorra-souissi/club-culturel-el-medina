@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription événement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-club">
+
+    <header class="site-header">
+        <div class="logo">
+            <h1>Club Culturel El Medina</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" hidden>
+
+        <label for="menu-toggle" class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="main-nav" aria-label="Menu principal">
+            <ul class="nav-list menu-desktop">
+                <li><a href="home.html">Accueil</a></li>
+                <li><a href="index.html">Connexion</a></li>
+                <li><a href="profile.html">Profil</a></li>
+                <li><a href="register-event.html" class="active">Inscription événement</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="adhesion.html">Adhésion</a></li>
+                <li><a href="calendrier.html">Calendrier</a></li>
+            </ul>
+
+            <div class="menu-mobile" hidden>
+                <a href="home.html">Accueil</a>
+                <a href="index.html">Connexion</a>
+                <a href="profile.html">Profil</a>
+                <a href="register-event.html">Inscription événement</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="adhesion.html">Adhésion</a>
+                <a href="calendrier.html">Calendrier</a>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <h2>Inscription à l'evenement :</h2>
+        <form id="inscription-form" class="form-container">
+            <label for="nom">Nom :</label>
+            <input id="nom" type="text" required placeholder="nom & prenom">
+
+            <p></p>
+
+            <label for="email">Email :</label>
+            <input id="email" type="email" required placeholder="username@gmail.com">
+
+            <p></p>
+
+            <label for="telephone">Numéro de téléphone :</label>
+            <input id="telephone" type="tel" required placeholder="27000000" pattern="\d{8}">
+
+            <p></p><br>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Evenement</th>
+                        <th>VIP</th>
+                        <th>Moyen</th>
+                        <th>Normal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Soiree Gnawa</td>
+                        <td>120 DT</td>
+                        <td>60 DT</td>
+                        <td>30 DT</td>
+                    </tr>
+                    <tr>
+                        <td>Soirée Poésie</td>
+                        <td>120 DT</td>
+                        <td>65 DT</td>
+                        <td>35 DT</td>
+                    </tr>
+                    <tr>
+                        <td>Exposition Art</td>
+                        <td>110 DT</td>
+                        <td>70 DT</td>
+                        <td>40 DT</td>
+                    </tr>
+                    <tr>
+                        <td>Atelier Théâtre</td>
+                        <td>110 DT</td>
+                        <td>75 DT</td>
+                        <td>45 DT</td>
+                    </tr>
+                </tbody>
+            </table><br>
+
+            <p></p>
+
+            <label for="prix">Choisissez un type de place :</label>
+            <select id="prix" name="prix">
+                <option value="VIP">VIP</option>
+                <option value="Moyen">Moyen</option>
+                <option value="Normal">Normal</option>
+            </select><br>
+
+            <p></p><br>
+
+            <label for="places">Nombre de places :</label>
+            <input id="places" name="places" type="number" min="1" max="10" required value="1"><br />
+            <br>
+            <p></p>
+
+            <label>Choisissez un ou plusieurs types d'evenement :</label><br>
+            <br>
+
+            <label for="event-gnawa">Soirée Gnawa</label><input id="event-gnawa" name="evenements" type="checkbox" value="Soirée Gnawa">
+            <br>
+
+            <label for="event-poesie">Soirée Poésie</label><input id="event-poesie" name="evenements" type="checkbox" value="Soirée Poésie">
+            <br>
+
+            <label for="event-art">Exposition Art</label><input id="event-art" name="evenements" type="checkbox" value="Exposition Art">
+            <br>
+
+            <label for="event-theatre">Atelier Théâtre</label><input id="event-theatre" name="evenements" type="checkbox" value="Atelier Théâtre">
+            <br>
+
+            <p></p><br>
+
+            <p>D'autre information sur vous:</p>
+            <textarea name="info-perso" id="info-perso" cols="40" rows="3" placeholder="facultatif"></textarea>
+
+            <div id="message" role="status"></div>
+
+            <div id="success-message" class="success" style="display: none;"></div>
+            <div id="error-message" class="error" style="display: none;"></div>
+
+            <button class="btn btn-primary" type="submit">S'inscrire</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Club Culturel El Medina – Tunis | Tous droits réservés</p>
+        <p><a href="contact.html">Contact</a> | <a href="about.html">À propos</a></p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

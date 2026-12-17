@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adhésion - Club Culturel El Medina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-club">
+
+    <header class="site-header">
+        <div class="logo">
+            <h1>Club Culturel El Medina</h1>
+        </div>
+        <input type="checkbox" id="menu-toggle" hidden>
+
+        <label for="menu-toggle" class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="main-nav" aria-label="Menu principal">
+            <ul class="nav-list menu-desktop">
+                <li><a href="home.html">Accueil</a></li>
+                <li><a href="index.html">Connexion</a></li>
+                <li><a href="profile.html">Profil</a></li>
+                <li><a href="register-event.html">Inscription événement</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="adhesion.html" class="active">Adhésion</a></li>
+                <li><a href="calendrier.html">Calendrier</a></li>
+            </ul>
+
+            <div class="menu-mobile" hidden>
+                <a href="home.html">Accueil</a>
+                <a href="index.html">Connexion</a>
+                <a href="profile.html">Profil</a>
+                <a href="register-event.html">Inscription événement</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="adhesion.html">Adhésion</a>
+                <a href="calendrier.html">Calendrier</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Devenez membre du Club Culturel El Medina</h2>
+        <p>En devenant membre, vous bénéficiez de tarifs réduits, d’une priorité d’inscription aux événements et vous
+            soutenez la culture locale.</p>
+
+        <form id="adhesion-form" class="form-container">
+
+            <fieldset>
+                <legend>Informations personnelles</legend>
+
+                <div class="form-group">
+                    <label for="nom">Nom et Prenom :</label>
+                    <input type="text" id="nom" name="nom" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="tel">Téléphone :</label>
+                    <input type="tel" id="tel" pattern="[0-9]{8}" placeholder="27000000">
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Date de naissance :</label>
+                    <input type="date" id="date">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Vos préférences</legend>
+
+                <div class="form-group">
+                    <label for="interets">Centres d’intérêt :</label><br>
+                    <select id="interets" multiple size="4">
+                        <option>Soirée Gnawa</option>
+                        <option>Soirée Poésie</option>
+                        <option>Exposition Art</option>
+                        <option>Atelier Théâtre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message ou Motivation :</label>
+                    <textarea id="message" rows="2" placeholder="ecrire ici ✔"></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+            <div id="adhesion-message" role="status"></div>
+
+        </form>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Club Culturel El Medina – Tunis | Tous droits réservés</p>
+        <p><a href="contact.html">Contact</a> | <a href="about.html">À propos</a></p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-club">
+
+    <header class="site-header">
+        <div class="logo">
+            <h1>Club Culturel El Medina</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" hidden>
+
+        <label for="menu-toggle" class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="main-nav" aria-label="Menu principal">
+            <ul class="nav-list menu-desktop">
+                <li><a href="home.html" class="active">Accueil</a></li>
+                <li><a href="index.html">Connexion</a></li>
+                <li><a href="profile.html">Profil</a></li>
+                <li><a href="register-event.html">Inscription événement</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="adhesion.html">Adhésion</a></li>
+                <li><a href="calendrier.html">Calendrier</a></li>
+            </ul>
+
+            <div class="menu-mobile">
+                <a href="home.html">Accueil</a>
+                <a href="index.html">Connexion</a>
+                <a href="profile.html">Profil</a>
+                <a href="register-event.html">Inscription événement</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="adhesion.html">Adhésion</a>
+                <a href="calendrier.html">Calendrier</a>
+            </div>
+        </nav>
+
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Bienvenue au Club Culturel El Medina</h2>
+            <p>Découvrez nos événements culturels à Tunis !</p>
+        </section>
+
+        <section class="evenements">
+            <h2>Événements à venir</h2>
+            <div class="event-grid"></div>
+            
+            <div class="event-grid">
+
+                <article class="card-event">
+                    <img src="image/soiree gnawa accueil.jpg"
+                        alt="Gnawa">
+                    <h3>Soirée Gnawa</h3>
+                    <p>Date : 15 mars 2026 | Lieu : Médina - <a href="soiree-gnawa.html" class="btn">Voir détails</a>
+                    </p>
+                </article><br><br>
+
+                <article class="card-event">
+                    <img src="image/soiree poesie accueil.jpg"
+                        alt="Poésie">
+                    <h3>Soirée Poésie</h3>
+                    <p>Date : 20 mars 2026 | Lieu : Théâtre - <a href="soiree-poesie.html" class="btn">Voir détails</a>
+                    </p>
+                </article><br><br>
+
+                <article class="card-event">
+                    <img src="image/exposition art accueil.jpg"
+                        alt="Expo">
+                    <h3>Exposition Art</h3>
+                    <p>Date : 25 mars 2026 | Lieu : Galerie - <a href="exposition-art.html" class="btn">Voir détails</a>
+                    </p>
+                </article><br><br>
+
+                <article class="card-event">
+                    <img src="image/atelier theatre accueil.jpg"
+                        alt="Théâtre">
+                    <h3>Atelier Théâtre</h3>
+                    <p>Date : 30 mars 2026 | Lieu : Maison culture - <a href="atelier-theatre.html" class="btn">Voir
+                            détails</a></p>
+                </article>
+
+            </div>
+
+            
+
+        </section>
+    </main><br>
+
+    <footer class="site-footer">
+        <p>© 2026 Club Culturel El Medina – Tunis | Tous droits réservés</p>
+        <p><a href="contact.html">Contact</a> | <a href="about.html">À propos</a></p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
